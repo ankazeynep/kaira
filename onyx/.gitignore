@@ -1,0 +1,5 @@
+node_modules
+dist
+# Private financial data never enters the repository
+.private
+private-seed/
